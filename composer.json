@@ -1,6 +1,6 @@
 {
     "name": "microweber-templates/proteinstore",
-    "description": "ProteinStore \u2014 a thin child of the Base template.",
+    "description": "ProteinStore — a thin child of the Base template.",
     "type": "microweber-template",
     "authors": [
         {
@@ -16,11 +16,6 @@
         "child",
         "base"
     ],
-    "autoload": {
-        "psr-4": {
-            "Templates\\ProteinStore\\": ""
-        }
-    },
     "extra": {
         "preview_url": "https://templates.microweber.com/proteinstore/public"
     },
