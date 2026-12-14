@@ -17,7 +17,8 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://templates.microweber.com/proteinstore/public"
+        "preview_url": "https://templates.microweber.com/proteinstore/public",
+        "target-dir": "ProteinStore"
     },
-    "target-dir": "ProteinStore"
+    "license": "MIT"
 }
