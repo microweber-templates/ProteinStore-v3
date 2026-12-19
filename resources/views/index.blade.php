@@ -1,6 +1,7 @@
 @extends('templates.base::layouts.master')
 
 @section('head')
+<link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mw-icons-mind/line/style.css">
 <style>
     body.ProteinStore .navigation-holder,
     body.ProteinStore #footer-layout,
@@ -65,8 +66,17 @@
     .ps-dots button.is-on { opacity: 1; }
     .ps-delivery { text-align: center; padding: 50px 20px; max-width: 820px; margin: 0 auto; }
     .ps-delivery h3 { font-size: 44px; font-weight: 400; color: #000; line-height: 1.5; margin: 0 0 18px; }
-    .ps-icons { display: flex; justify-content: space-around; color: #669933; margin-bottom: 16px; }
-    .ps-icons svg { width: 65px; height: 65px; fill: currentColor; }
+    .ps-icons { display: flex; justify-content: space-around; align-items: center; color: #000; margin-bottom: 16px; }
+    .ps-icons i,
+    .ps-icons i:before {
+        font-family: icomoon;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 65px;
+        line-height: 1;
+        color: #000;
+    }
+    .ps-icons i { display: inline-block; }
     .ps-delivery p { font-size: 20px; margin: 0; line-height: 1.5; }
     .ps-split { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; padding: 40px 48px; }
     .ps-split h3 { margin: 0 0 16px; font-size: 44px; font-weight: 400; color: #000; line-height: 1.5; }
@@ -245,9 +255,9 @@
     <section class="ps-delivery">
         <h3>About Our Delivery</h3>
         <div class="ps-icons" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M2 12c4-6 8-6 10-4 1 4-2 6-2 6l4 2s4-2 8-1c0 4-6 7-10 5l-2 2s-2-4-8-10z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M2 10h6l2-4h4l2 4h6v3h-2v7h-3v-7H7v7H4v-7H2v-3zm8 1h4v2h-4v-2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M14 4a3 3 0 1 1-2 5.2V11l7 2v2h-2v5h-2v-4H9v4H7v-5H5v-2l7-2V9.2A3 3 0 0 1 14 4z"/></svg>
+            <i class="mw-micon-Bird-DeliveringLetter"></i>
+            <i class="mw-micon-Dumbbell"></i>
+            <i class="mw-micon-Back"></i>
         </div>
         <p>Pick up the goods from our warehouse for free, or use courier service on the territory of the city and its environs for $35. Mail delivery is available throughout USA. Fast and simple delivery.<br>Return of products.<br>Contact us to learn more about delivery.</p>
     </section>
