@@ -154,6 +154,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 <div class="ps" id="top">
     <header class="ps-header">
         <div class="ps-top">
@@ -403,4 +404,5 @@
 })();
 </script>
 
+</div>
 @endsection
