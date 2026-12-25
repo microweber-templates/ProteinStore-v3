@@ -85,6 +85,9 @@
     .ps-join { text-align: center; padding: 50px 20px 70px; }
     .ps-join h3 { margin: 0 0 10px; font-size: 44px; font-weight: 400; color: #000; line-height: 1.5; }
     .ps-join p { margin: 0 0 22px; font-size: 18px; }
+    /* Light sections set their own body copy colour so an inherited pale paragraph token cannot wash the text out. */
+    .ps .ps-grid p, .ps .ps-delivery p, .ps .ps-split p, .ps .ps-join p { color: #444; }
+    .ps .ps-footer .ps-credit { color: #666; }
     .ps-form { max-width: 420px; margin: 0 auto; display: grid; gap: 12px; }
     .ps-form input { width: 100%; box-sizing: border-box; border: 1px solid #ccc; padding: 10px 12px; font-size: 16px; }
     .ps-form button { background: #669933; color: #fff; border: 0; padding: 12px 16px; font-size: 16px; cursor: pointer; }
